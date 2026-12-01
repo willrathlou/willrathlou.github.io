@@ -215,9 +215,10 @@ var starttime = document.getElementById('start').value = localStorage.getItem("s
         earned.textContent = '£' + (secs * perSec).toFixed(2);   
         }
 
-        if (monthVal != null) {
-        sMonth.textContent = '£' + monthVal.toFixed(2);   
-        }
+
+        //if (monthVal != null) {
+        //sMonth.textContent = '£' + monthVal.toFixed(2);   
+        //}
         
     }
 
