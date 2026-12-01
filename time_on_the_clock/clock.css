@@ -258,10 +258,3 @@ display:none}
 
 }
 
-@media (orientation: portrait) {
-  .times {
-    rid-template-columns:1fr 1fr;
-    gap:0px
-    max-width : 45%;
-  }
-}
