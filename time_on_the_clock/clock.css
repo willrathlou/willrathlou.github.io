@@ -261,5 +261,6 @@ display:none}
 @media (orientation: portrait) {
  #start {
   padding:0px;
+  max-width: 45%
  }
 }
