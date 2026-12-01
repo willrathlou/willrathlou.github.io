@@ -259,8 +259,9 @@ display:none}
 }
 
 @media (orientation: portrait) {
- #start {
-  padding:0px;
-  max-width: 45%
- }
+  .times {
+    rid-template-columns:1fr 1fr;
+    gap:0px
+    max-width : 45%;
+  }
 }
