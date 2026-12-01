@@ -216,6 +216,7 @@ var starttime = document.getElementById('start').value = localStorage.getItem("s
         }
 
         console.log(monthVal)
+        
         if (monthVal != null) {
         sMonth.textContent = '£' + monthVal.toFixed(2);   
         }
