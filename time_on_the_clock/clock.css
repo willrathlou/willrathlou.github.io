@@ -100,6 +100,16 @@ outline-offset:2px}
   text-transform:uppercase;
   font-size:16px;border:1px solid #8c1c2b}
 
+@media (orientation: portrait) {
+ #btnIn {
+    background:#8c1c2b;
+  padding:14px 32px;
+  letter-spacing:0.16em;
+  text-transform:uppercase;
+  font-size:16px;border:1px solid #8c1c2b
+ }
+}
+
 #btnIn:hover {
   background:#7e1926
 }
