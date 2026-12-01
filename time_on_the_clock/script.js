@@ -210,7 +210,11 @@ var starttime = document.getElementById('start').value = localStorage.getItem("s
         } else {
             note.textContent = 'Clock in to start earning.';
         }
-        earned.textContent = '£' + (secs * perSec).toFixed(2);
+        
+        if (secs != null) {
+        earned.textContent = '£' + (secs * perSec).toFixed(2);   
+        }
+        
         sMonth.textContent = '£' + monthVal.toFixed(2);
     }
 
