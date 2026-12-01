@@ -214,8 +214,11 @@ var starttime = document.getElementById('start').value = localStorage.getItem("s
         if (secs != null) {
         earned.textContent = '£' + (secs * perSec).toFixed(2);   
         }
+
+        if (monthVal != null) {
+        sMonth.textContent = '£' + monthVal.toFixed(2);   
+        }
         
-        sMonth.textContent = '£' + monthVal.toFixed(2);
     }
 
     [wage, hpw, payday, start, end].forEach(function(el) {
